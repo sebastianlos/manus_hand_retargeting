@@ -1,0 +1,79 @@
+[0.000000] (-) TimerEvent: {}
+[0.000178] (telekinesis) JobQueued: {'identifier': 'telekinesis', 'dependencies': OrderedDict()}
+[0.000499] (telekinesis) JobStarted: {'identifier': 'telekinesis'}
+[0.099209] (-) TimerEvent: {}
+[0.199597] (-) TimerEvent: {}
+[0.299910] (-) TimerEvent: {}
+[0.400282] (-) TimerEvent: {}
+[0.500732] (-) TimerEvent: {}
+[0.601030] (-) TimerEvent: {}
+[0.701419] (-) TimerEvent: {}
+[0.801874] (-) TimerEvent: {}
+[0.902107] (-) TimerEvent: {}
+[1.002337] (-) TimerEvent: {}
+[1.102580] (-) TimerEvent: {}
+[1.202836] (-) TimerEvent: {}
+[1.303086] (-) TimerEvent: {}
+[1.403348] (-) TimerEvent: {}
+[1.503584] (-) TimerEvent: {}
+[1.603894] (-) TimerEvent: {}
+[1.704281] (-) TimerEvent: {}
+[1.804706] (-) TimerEvent: {}
+[1.905290] (-) TimerEvent: {}
+[1.907815] (telekinesis) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/telekinesis/build/telekinesis/build', '--no-deps', 'symlink_data'], 'cwd': '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/telekinesis/build/telekinesis', 'env': {'ISP': 'x86_64', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'MACHTYPE': 'x86_64', 'USER': 'f_gteam', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'CUPS_SERVER': 'rmc-printserver.robotic.dlr.de:631', 'HOSTNAME': 'rmc-lx0056', 'XDG_SESSION_TYPE': 'x11', 'XDG_CACHE_HOME': '/run/user/88887/.cache', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/zenoh_cpp_vendor/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/opt/conan/packages/cuda/11.2.001/3rdparty/stable/package/72f9cd1f4860940c88cb5902eb34687f275dd97f/lib64:', 'HOME': '/home/f_gteam', 'CONDA_SHLVL': '0', 'OLDPWD': '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/telekinesis/telekinesis', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge:appmenu-gtk-module', 'PS1': '\\[\\033[38;5;30m\\]\\u@\\h:\\[$(tput sgr0)\\]\\[\\033[38;5;160m\\]$(p=${PWD/#"$HOME"/~};((${#p}>48))&&echo "${p::12}…${p:(-35)}"||echo "\\w")\\[\\033[34m\\]$(__git_ps1)\\[\\033[38;5;160m\\]> \\[$(tput sgr0)\\]', 'SYSTEMD_EXEC_PID': '52971', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/88887/bus', 'COLORTERM': 'truecolor', '_CE_M': '', '_CONDA_ROOT': '/home/f_gteam/miniforge3', 'UBUNTU_MENUPROXY': '1', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'QT_QPA_PLATFORMTHEME': 'qt5ct', 'IM_CONFIG_PHASE': '1', 'COLCON_PREFIX_PATH': '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/telekinesis/telekinesis/install', 'INFOPATH': '/opt/TeXLive/latest/texmf-dist/doc/info', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'f_gteam', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-88887.slice/user@88887.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'f_gteam', 'UNAME': 'rmc-lx0056', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'DLRRM_HOST_PLATFORM': 'ubuntu2404-x86_64', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/opt/rmc-build-tools/ubuntu2404-x86_64/python-pkgs/bin:/opt/rmc-build-tools/any/seqmedit:/opt/rmc-build-tools/any/cissy2/bin/linux:/opt/rmc-build-tools/any/scripts:/opt/rmc-build-tools/ubuntu2404-x86_64/python-pkgs/bin:/opt/rmc-build-tools/any/seqmedit:/opt/rmc-build-tools/any/cissy2/bin/linux:/opt/rmc-build-tools/any/scripts:/volume/projects/f_gteam/packages/cissy-python-tools:/opt/rmc-build-tools/ubuntu2404-x86_64/python-pkgs/bin:/opt/rmc-build-tools/any/seqmedit:/opt/rmc-build-tools/any/cissy2/bin/linux:/opt/rmc-build-tools/any/scripts:/opt/conan/packages/cuda/11.2.001/3rdparty/stable/package/72f9cd1f4860940c88cb5902eb34687f275dd97f/bin:/home/f_gteam/miniforge3/condabin:/home/schm_fl/foreign_packages/emacs/24.5/ubuntu2404-x86_64/install/bin:/home/f_gteam/bin/ubuntu2404-x86_64:/usr/local/sbin:/usr/local/bin:/usr/sbin:/opt/TeXLive/latest/bin/x86_64-linux:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/quest/bin:/volume/software/common/packages/rmpm/2.3.50/bin/linux', 'SESSION_MANAGER': 'local/rmc-lx0056:@/tmp/.ICE-unix/52946,unix/rmc-lx0056:/tmp/.ICE-unix/52946', 'XDG_MENU_PREFIX': 'gnome-', 'OS': 'Linux', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/7e1e8258_4671_4c87_8556_6c1c764a07bf', 'XDG_RUNTIME_DIR': '/run/user/88887', 'DISPLAY': ':1', 'HISTSIZE': '10000', 'LANG': 'en_US.utf8', 'HISEFILESIZE': '10000', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/88887/gdm/Xauthority', 'GNOME_TERMINAL_SERVICE': ':1.146', 'SSH_AUTH_SOCK': '/run/user/88887/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/f_gteam/miniforge3/bin/python', 'SHELL': '/bin/bash', 'CPY_PATH': '/volume/projects/f_gteam/packages/cissy-python-tools', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'GPG_AGENT_INFO': '/run/user/88887/gnupg/S.gpg-agent:0:1', 'NODETYPE': 'Linux', '_CONDA_EXE': '/home/f_gteam/miniforge3/bin/conda', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/telekinesis/build/telekinesis', 'SYSTYPE': 'x86_64-linux', 'CISSY_SOURCE_CMD': 'source /opt/rmc-build-tools/sourceme.sh', 'CUDA_HOME': '/opt/conan/packages/cuda/11.2.001/3rdparty/stable/package/72f9cd1f4860940c88cb5902eb34687f275dd97f', 'USRBIN': 'ubuntu2404-x86_64', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg:/usr/share/kubuntu-default-settings/kf5-settings', 'CONDA_EXE': '/home/f_gteam/miniforge3/bin/conda', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'USROBJ': 'ubuntu2404-x86_64', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/telekinesis/build/telekinesis/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/telekinesis/install/telekinesis/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages:/opt/rmc-build-tools/any/cissy2/python3:/opt/rmc-build-tools/any/cissy2/python3:/opt/rmc-build-tools/any/cissy2/python3:/home/f_gteam/projects/packages/::/opt/rmc-build-tools/ubuntu2404-x86_64/python-pkgs:/opt/rmc-build-tools/ubuntu2404-x86_64/python-pkgs:/opt/rmc-build-tools/ubuntu2404-x86_64/python-pkgs', 'GCC_VERSION': '13.3', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'MANPATH': ':/opt/TeXLive/latest/texmf-dist/doc/man', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[2.005396] (-) TimerEvent: {}
+[2.087721] (telekinesis) StderrLine: {'line': b'/usr/lib/python3/dist-packages/setuptools/dist.py:744: SetuptoolsDeprecationWarning: Invalid dash-separated options\n'}
+[2.087977] (telekinesis) StderrLine: {'line': b'!!\n'}
+[2.088124] (telekinesis) StderrLine: {'line': b'\n'}
+[2.088273] (telekinesis) StderrLine: {'line': b'        ********************************************************************************\n'}
+[2.088397] (telekinesis) StderrLine: {'line': b"        Usage of dash-separated 'index-url' will not be supported in future\n"}
+[2.088517] (telekinesis) StderrLine: {'line': b"        versions. Please use the underscore name 'index_url' instead.\n"}
+[2.088670] (telekinesis) StderrLine: {'line': b'\n'}
+[2.088809] (telekinesis) StderrLine: {'line': b'        This deprecation is overdue, please update your project and remove deprecated\n'}
+[2.088960] (telekinesis) StderrLine: {'line': b'        calls to avoid build errors in the future.\n'}
+[2.089089] (telekinesis) StderrLine: {'line': b'\n'}
+[2.089208] (telekinesis) StderrLine: {'line': b'        See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.\n'}
+[2.089324] (telekinesis) StderrLine: {'line': b'        ********************************************************************************\n'}
+[2.089447] (telekinesis) StderrLine: {'line': b'\n'}
+[2.089573] (telekinesis) StderrLine: {'line': b'!!\n'}
+[2.089681] (telekinesis) StderrLine: {'line': b'  opt = self.warn_dash_deprecation(opt, section)\n'}
+[2.105472] (-) TimerEvent: {}
+[2.205718] (-) TimerEvent: {}
+[2.306101] (-) TimerEvent: {}
+[2.406495] (-) TimerEvent: {}
+[2.506926] (-) TimerEvent: {}
+[2.562706] (telekinesis) StdoutLine: {'line': b'running develop\n'}
+[2.607061] (-) TimerEvent: {}
+[2.707358] (-) TimerEvent: {}
+[2.807571] (-) TimerEvent: {}
+[2.907946] (-) TimerEvent: {}
+[3.008345] (-) TimerEvent: {}
+[3.072776] (telekinesis) StdoutLine: {'line': b'running egg_info\n'}
+[3.073091] (telekinesis) StdoutLine: {'line': b'creating telekinesis.egg-info\n'}
+[3.108432] (-) TimerEvent: {}
+[3.125248] (telekinesis) StdoutLine: {'line': b'writing telekinesis.egg-info/PKG-INFO\n'}
+[3.126928] (telekinesis) StdoutLine: {'line': b'writing dependency_links to telekinesis.egg-info/dependency_links.txt\n'}
+[3.127804] (telekinesis) StdoutLine: {'line': b'writing entry points to telekinesis.egg-info/entry_points.txt\n'}
+[3.128403] (telekinesis) StdoutLine: {'line': b'writing requirements to telekinesis.egg-info/requires.txt\n'}
+[3.128846] (telekinesis) StdoutLine: {'line': b'writing top-level names to telekinesis.egg-info/top_level.txt\n'}
+[3.129843] (telekinesis) StdoutLine: {'line': b"writing manifest file 'telekinesis.egg-info/SOURCES.txt'\n"}
+[3.208586] (-) TimerEvent: {}
+[3.235306] (telekinesis) StdoutLine: {'line': b"reading manifest file 'telekinesis.egg-info/SOURCES.txt'\n"}
+[3.236730] (telekinesis) StdoutLine: {'line': b"writing manifest file 'telekinesis.egg-info/SOURCES.txt'\n"}
+[3.308757] (-) TimerEvent: {}
+[3.321250] (telekinesis) StdoutLine: {'line': b'running build_ext\n'}
+[3.321587] (telekinesis) StdoutLine: {'line': b'Creating /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/telekinesis/install/telekinesis/lib/python3.12/site-packages/telekinesis.egg-link (link to .)\n'}
+[3.323583] (telekinesis) StdoutLine: {'line': b'Installing dummy_glove_publisher script to /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/telekinesis/install/telekinesis/lib/telekinesis\n'}
+[3.324880] (telekinesis) StdoutLine: {'line': b'Installing leap_ik script to /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/telekinesis/install/telekinesis/lib/telekinesis\n'}
+[3.326066] (telekinesis) StdoutLine: {'line': b'\n'}
+[3.326364] (telekinesis) StdoutLine: {'line': b'Installed /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/telekinesis/build/telekinesis\n'}
+[3.326656] (telekinesis) StdoutLine: {'line': b'running symlink_data\n'}
+[3.326921] (telekinesis) StdoutLine: {'line': b'creating /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/telekinesis/install/telekinesis/share/ament_index\n'}
+[3.327173] (telekinesis) StdoutLine: {'line': b'creating /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/telekinesis/install/telekinesis/share/ament_index/resource_index\n'}
+[3.327477] (telekinesis) StdoutLine: {'line': b'creating /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/telekinesis/install/telekinesis/share/ament_index/resource_index/packages\n'}
+[3.359408] (telekinesis) StdoutLine: {'line': b'symbolically linking /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/telekinesis/build/telekinesis/resource/telekinesis -> /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/telekinesis/install/telekinesis/share/ament_index/resource_index/packages\n'}
+[3.359902] (telekinesis) StdoutLine: {'line': b'symbolically linking /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/telekinesis/build/telekinesis/package.xml -> /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/telekinesis/install/telekinesis/share/telekinesis\n'}
+[3.401526] (telekinesis) CommandEnded: {'returncode': 0}
+[3.408975] (-) TimerEvent: {}
+[3.453327] (telekinesis) JobEnded: {'identifier': 'telekinesis', 'rc': 0}
+[3.456544] (-) EventReactorShutdown: {}

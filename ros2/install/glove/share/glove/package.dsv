@@ -1,0 +1,9 @@
+source;share/glove/hook/pythonpath.ps1
+source;share/glove/hook/pythonpath.dsv
+source;share/glove/hook/pythonpath.sh
+source;share/glove/hook/ament_prefix_path.ps1
+source;share/glove/hook/ament_prefix_path.dsv
+source;share/glove/hook/ament_prefix_path.sh
+source;../../build/glove/share/glove/hook/pythonpath_develop.ps1
+source;../../build/glove/share/glove/hook/pythonpath_develop.dsv
+source;../../build/glove/share/glove/hook/pythonpath_develop.sh

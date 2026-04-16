@@ -18,9 +18,16 @@ setup(
     description='TODO: Package description',
     license='TODO: License declaration',
     tests_require=['pytest'],
-    entry_points={
-        'console_scripts': [
-            'leap_ik = telekinesis.leap_ik:main'
+    # entry_points={
+    #     'console_scripts': [
+    #         'leap_ik = telekinesis.leap_ik:main'
+    #     ],
+    # },
+
+   entry_points={
+    'console_scripts': [
+        'leap_ik = telekinesis.leap_ik:main',
+        'dummy_glove_publisher = telekinesis.dummy_glove_publisher:main',
         ],
     },
 )

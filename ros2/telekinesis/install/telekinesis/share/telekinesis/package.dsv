@@ -1,0 +1,9 @@
+source;share/telekinesis/hook/pythonpath.ps1
+source;share/telekinesis/hook/pythonpath.dsv
+source;share/telekinesis/hook/pythonpath.sh
+source;share/telekinesis/hook/ament_prefix_path.ps1
+source;share/telekinesis/hook/ament_prefix_path.dsv
+source;share/telekinesis/hook/ament_prefix_path.sh
+source;../../build/telekinesis/share/telekinesis/hook/pythonpath_develop.ps1
+source;../../build/telekinesis/share/telekinesis/hook/pythonpath_develop.dsv
+source;../../build/telekinesis/share/telekinesis/hook/pythonpath_develop.sh
