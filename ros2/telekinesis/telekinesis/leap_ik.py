@@ -22,6 +22,8 @@ class LeapPybulletIK(Node):
         # start pybullet
         #clid = p.connect(p.SHARED_MEMORY)
         #clid = p.connect(p.DIRECT)
+        print("IK NODE STARTED")
+        self.get_logger().info("IK NODE STARTED")
         p.connect(p.GUI)
         # load right leap hand      
         path_src = os.path.abspath(__file__)
@@ -41,6 +43,8 @@ class LeapPybulletIK(Node):
                
             self.pub_hand = self.create_publisher(JointState, '/leaphand_node/cmd_allegro_left', 10)
             self.sub_skeleton = self.create_subscription(PoseArray, "/glove/l_short", self.get_glove_data, 10)
+            print("SUB CREATED left")
+            self.get_logger().info("SUB CREATED left")
         else:
             path_src = os.path.join(path_src, "leap_hand_mesh_right/robot_pybullet.urdf")
             ##You may have to set this path for your setup on ROS2
@@ -53,6 +57,8 @@ class LeapPybulletIK(Node):
             
             self.pub_hand = self.create_publisher(JointState, '/leaphand_node/cmd_allegro_right', 10)
             self.sub_skeleton = self.create_subscription(PoseArray, "/glove/r_short", self.get_glove_data, 10)
+            print("SUB CREATED right")
+            self.get_logger().info("SUB CREATED right")
 
         self.numJoints = p.getNumJoints(self.LeapId)
         p.setGravity(0, 0, 0)
@@ -93,6 +99,7 @@ class LeapPybulletIK(Node):
     def get_glove_data(self, pose):
         #gets the data converts it and then computes IK and visualizes
         poses = pose.poses
+        self.get_logger().info(f"poses received: {len(pose.poses)}")
         hand_pos = []  
         for i in range(0,10):
             hand_pos.append([poses[i].position.x * self.glove_to_leap_mapping_scale * 1.15, poses[i].position.y * self.glove_to_leap_mapping_scale, -poses[i].position.z * self.glove_to_leap_mapping_scale])
