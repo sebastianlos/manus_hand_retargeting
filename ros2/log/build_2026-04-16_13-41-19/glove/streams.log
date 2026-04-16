@@ -1,0 +1,33 @@
+[2.127s] Invoking command in '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/glove': CISSY_SOURCE_CMD=source /opt/rmc-build-tools/sourceme.sh DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/glove/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/glove/build --no-deps symlink_data
+[2.277s] /usr/lib/python3/dist-packages/setuptools/dist.py:744: SetuptoolsDeprecationWarning: Invalid dash-separated options
+[2.277s] !!
+[2.277s] 
+[2.277s]         ********************************************************************************
+[2.278s]         Usage of dash-separated 'index-url' will not be supported in future
+[2.278s]         versions. Please use the underscore name 'index_url' instead.
+[2.278s] 
+[2.278s]         This deprecation is overdue, please update your project and remove deprecated
+[2.279s]         calls to avoid build errors in the future.
+[2.279s] 
+[2.279s]         See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+[2.279s]         ********************************************************************************
+[2.280s] 
+[2.280s] !!
+[2.280s]   opt = self.warn_dash_deprecation(opt, section)
+[2.779s] running develop
+[3.315s] running egg_info
+[3.369s] writing glove.egg-info/PKG-INFO
+[3.371s] writing dependency_links to glove.egg-info/dependency_links.txt
+[3.371s] writing entry points to glove.egg-info/entry_points.txt
+[3.372s] writing requirements to glove.egg-info/requires.txt
+[3.373s] writing top-level names to glove.egg-info/top_level.txt
+[3.480s] reading manifest file 'glove.egg-info/SOURCES.txt'
+[3.481s] writing manifest file 'glove.egg-info/SOURCES.txt'
+[3.570s] running build_ext
+[3.571s] Creating /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove/lib/python3.12/site-packages/glove.egg-link (link to .)
+[3.573s] Installing read_and_send script to /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove/lib/glove
+[3.574s] Installing read_and_send_zmq script to /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove/lib/glove
+[3.576s] 
+[3.576s] Installed /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/glove
+[3.576s] running symlink_data
+[3.662s] Invoked command in '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/glove' returned '0': CISSY_SOURCE_CMD=source /opt/rmc-build-tools/sourceme.sh DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/glove/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/glove/build --no-deps symlink_data

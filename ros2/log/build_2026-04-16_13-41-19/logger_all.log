@@ -1,0 +1,199 @@
+[0.294s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.294s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x74c1849404d0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x74c1849d1250>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x74c1849d1250>>, mixin_verb=('build',))
+[0.337s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.337s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.337s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.337s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.337s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.337s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.337s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2'
+[0.338s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.338s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.338s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.338s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.338s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.338s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.338s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.338s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.338s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(glove) by extensions ['ignore', 'ignore_ament_install']
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(glove) by extension 'ignore'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(glove) by extension 'ignore_ament_install'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(glove) by extensions ['colcon_pkg']
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(glove) by extension 'colcon_pkg'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(glove) by extensions ['colcon_meta']
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(glove) by extension 'colcon_meta'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(glove) by extensions ['ros']
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(glove) by extension 'ros'
+[0.368s] DEBUG:colcon.colcon_core.package_identification:Package 'glove' with type 'ros.ament_python' and name 'glove'
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['ignore', 'ignore_ament_install']
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'ignore'
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'ignore_ament_install'
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['colcon_pkg']
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'colcon_pkg'
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['colcon_meta']
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'colcon_meta'
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['ros']
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'ros'
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['cmake', 'python']
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'cmake'
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'python'
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['python_setup_py']
+[0.369s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'python_setup_py'
+[0.370s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extensions ['ignore', 'ignore_ament_install']
+[0.370s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extension 'ignore'
+[0.370s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extension 'ignore_ament_install'
+[0.370s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extensions ['colcon_pkg']
+[0.370s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extension 'colcon_pkg'
+[0.370s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extensions ['colcon_meta']
+[0.370s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extension 'colcon_meta'
+[0.370s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extensions ['ros']
+[0.370s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extension 'ros'
+[0.370s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extensions ['cmake', 'python']
+[0.370s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extension 'cmake'
+[0.370s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extension 'python'
+[0.370s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extensions ['python_setup_py']
+[0.370s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extension 'python_setup_py'
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(telekinesis) by extensions ['ignore', 'ignore_ament_install']
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(telekinesis) by extension 'ignore'
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(telekinesis) by extension 'ignore_ament_install'
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(telekinesis) by extensions ['colcon_pkg']
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(telekinesis) by extension 'colcon_pkg'
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(telekinesis) by extensions ['colcon_meta']
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(telekinesis) by extension 'colcon_meta'
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(telekinesis) by extensions ['ros']
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(telekinesis) by extension 'ros'
+[0.373s] DEBUG:colcon.colcon_core.package_identification:Package 'telekinesis' with type 'ros.ament_python' and name 'telekinesis'
+[0.373s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.373s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.373s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.373s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.373s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.393s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.393s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.396s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install
+[0.399s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 491 installed packages in /opt/ros/jazzy
+[0.400s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.488s] Level 5:colcon.colcon_core.verb:set package 'glove' build argument 'cmake_args' from command line to 'None'
+[0.488s] Level 5:colcon.colcon_core.verb:set package 'glove' build argument 'cmake_target' from command line to 'None'
+[0.488s] Level 5:colcon.colcon_core.verb:set package 'glove' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.488s] Level 5:colcon.colcon_core.verb:set package 'glove' build argument 'cmake_clean_cache' from command line to 'False'
+[0.488s] Level 5:colcon.colcon_core.verb:set package 'glove' build argument 'cmake_clean_first' from command line to 'False'
+[0.488s] Level 5:colcon.colcon_core.verb:set package 'glove' build argument 'cmake_force_configure' from command line to 'False'
+[0.488s] Level 5:colcon.colcon_core.verb:set package 'glove' build argument 'ament_cmake_args' from command line to 'None'
+[0.488s] Level 5:colcon.colcon_core.verb:set package 'glove' build argument 'catkin_cmake_args' from command line to 'None'
+[0.488s] Level 5:colcon.colcon_core.verb:set package 'glove' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.488s] DEBUG:colcon.colcon_core.verb:Building package 'glove' with the following arguments: {'ament_cmake_args': None, 'build_base': '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/glove', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove', 'merge_install': False, 'path': '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/glove', 'symlink_install': True, 'test_result_base': None}
+[0.488s] Level 5:colcon.colcon_core.verb:set package 'telekinesis' build argument 'cmake_args' from command line to 'None'
+[0.488s] Level 5:colcon.colcon_core.verb:set package 'telekinesis' build argument 'cmake_target' from command line to 'None'
+[0.489s] Level 5:colcon.colcon_core.verb:set package 'telekinesis' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.489s] Level 5:colcon.colcon_core.verb:set package 'telekinesis' build argument 'cmake_clean_cache' from command line to 'False'
+[0.489s] Level 5:colcon.colcon_core.verb:set package 'telekinesis' build argument 'cmake_clean_first' from command line to 'False'
+[0.489s] Level 5:colcon.colcon_core.verb:set package 'telekinesis' build argument 'cmake_force_configure' from command line to 'False'
+[0.489s] Level 5:colcon.colcon_core.verb:set package 'telekinesis' build argument 'ament_cmake_args' from command line to 'None'
+[0.489s] Level 5:colcon.colcon_core.verb:set package 'telekinesis' build argument 'catkin_cmake_args' from command line to 'None'
+[0.489s] Level 5:colcon.colcon_core.verb:set package 'telekinesis' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.489s] DEBUG:colcon.colcon_core.verb:Building package 'telekinesis' with the following arguments: {'ament_cmake_args': None, 'build_base': '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/telekinesis', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis', 'merge_install': False, 'path': '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/telekinesis', 'symlink_install': True, 'test_result_base': None}
+[0.489s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.490s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.490s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/glove' with build type 'ament_python'
+[0.490s] Level 1:colcon.colcon_core.shell:create_environment_hook('glove', 'ament_prefix_path')
+[0.493s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.493s] INFO:colcon.colcon_core.shell:Creating environment hook '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove/share/glove/hook/ament_prefix_path.ps1'
+[0.494s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove/share/glove/hook/ament_prefix_path.dsv'
+[0.495s] INFO:colcon.colcon_core.shell:Creating environment hook '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove/share/glove/hook/ament_prefix_path.sh'
+[0.497s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.497s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.504s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/telekinesis' with build type 'ament_python'
+[0.504s] Level 1:colcon.colcon_core.shell:create_environment_hook('telekinesis', 'ament_prefix_path')
+[0.504s] INFO:colcon.colcon_core.shell:Creating environment hook '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/share/telekinesis/hook/ament_prefix_path.ps1'
+[0.505s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/share/telekinesis/hook/ament_prefix_path.dsv'
+[0.507s] INFO:colcon.colcon_core.shell:Creating environment hook '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/share/telekinesis/hook/ament_prefix_path.sh'
+[0.508s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.508s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.904s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/glove'
+[0.905s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.905s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.289s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/telekinesis'
+[1.289s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.290s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.614s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/telekinesis': CISSY_SOURCE_CMD=source /opt/rmc-build-tools/sourceme.sh DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/telekinesis/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/telekinesis/build --no-deps symlink_data
+[2.618s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/glove': CISSY_SOURCE_CMD=source /opt/rmc-build-tools/sourceme.sh DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/glove/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/glove/build --no-deps symlink_data
+[4.124s] Level 1:colcon.colcon_core.shell:create_environment_hook('telekinesis', 'pythonpath_develop')
+[4.125s] INFO:colcon.colcon_core.shell:Creating environment hook '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/telekinesis/share/telekinesis/hook/pythonpath_develop.ps1'
+[4.126s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/telekinesis' returned '0': CISSY_SOURCE_CMD=source /opt/rmc-build-tools/sourceme.sh DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/telekinesis/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/telekinesis/build --no-deps symlink_data
+[4.127s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/telekinesis/share/telekinesis/hook/pythonpath_develop.dsv'
+[4.128s] INFO:colcon.colcon_core.shell:Creating environment hook '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/telekinesis/share/telekinesis/hook/pythonpath_develop.sh'
+[4.131s] Level 1:colcon.colcon_core.environment:checking '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis' for CMake module files
+[4.133s] Level 1:colcon.colcon_core.environment:checking '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis' for CMake config files
+[4.136s] Level 1:colcon.colcon_core.environment:checking '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/lib'
+[4.137s] Level 1:colcon.colcon_core.environment:checking '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/bin'
+[4.137s] Level 1:colcon.colcon_core.environment:checking '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/lib/pkgconfig/telekinesis.pc'
+[4.137s] Level 1:colcon.colcon_core.environment:checking '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/lib/python3.12/site-packages'
+[4.137s] Level 1:colcon.colcon_core.shell:create_environment_hook('telekinesis', 'pythonpath')
+[4.137s] INFO:colcon.colcon_core.shell:Creating environment hook '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/share/telekinesis/hook/pythonpath.ps1'
+[4.139s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/share/telekinesis/hook/pythonpath.dsv'
+[4.140s] INFO:colcon.colcon_core.shell:Creating environment hook '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/share/telekinesis/hook/pythonpath.sh'
+[4.141s] Level 1:colcon.colcon_core.environment:checking '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/bin'
+[4.141s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(telekinesis)
+[4.142s] INFO:colcon.colcon_core.shell:Creating package script '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/share/telekinesis/package.ps1'
+[4.143s] INFO:colcon.colcon_core.shell:Creating package descriptor '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/share/telekinesis/package.dsv'
+[4.145s] INFO:colcon.colcon_core.shell:Creating package script '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/share/telekinesis/package.sh'
+[4.146s] INFO:colcon.colcon_core.shell:Creating package script '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/share/telekinesis/package.bash'
+[4.147s] INFO:colcon.colcon_core.shell:Creating package script '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/share/telekinesis/package.zsh'
+[4.149s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/share/colcon-core/packages/telekinesis)
+[4.150s] Level 1:colcon.colcon_core.shell:create_environment_hook('glove', 'pythonpath_develop')
+[4.150s] INFO:colcon.colcon_core.shell:Creating environment hook '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/glove/share/glove/hook/pythonpath_develop.ps1'
+[4.152s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/glove/share/glove/hook/pythonpath_develop.dsv'
+[4.153s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/glove' returned '0': CISSY_SOURCE_CMD=source /opt/rmc-build-tools/sourceme.sh DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/glove/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/glove/build --no-deps symlink_data
+[4.154s] INFO:colcon.colcon_core.shell:Creating environment hook '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/glove/share/glove/hook/pythonpath_develop.sh'
+[4.156s] Level 1:colcon.colcon_core.environment:checking '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove' for CMake module files
+[4.159s] Level 1:colcon.colcon_core.environment:checking '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove' for CMake config files
+[4.162s] Level 1:colcon.colcon_core.environment:checking '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove/lib'
+[4.163s] Level 1:colcon.colcon_core.environment:checking '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove/bin'
+[4.163s] Level 1:colcon.colcon_core.environment:checking '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove/lib/pkgconfig/glove.pc'
+[4.163s] Level 1:colcon.colcon_core.environment:checking '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove/lib/python3.12/site-packages'
+[4.164s] Level 1:colcon.colcon_core.shell:create_environment_hook('glove', 'pythonpath')
+[4.164s] INFO:colcon.colcon_core.shell:Creating environment hook '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove/share/glove/hook/pythonpath.ps1'
+[4.166s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove/share/glove/hook/pythonpath.dsv'
+[4.168s] INFO:colcon.colcon_core.shell:Creating environment hook '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove/share/glove/hook/pythonpath.sh'
+[4.170s] Level 1:colcon.colcon_core.environment:checking '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove/bin'
+[4.170s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(glove)
+[4.171s] INFO:colcon.colcon_core.shell:Creating package script '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove/share/glove/package.ps1'
+[4.174s] INFO:colcon.colcon_core.shell:Creating package descriptor '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove/share/glove/package.dsv'
+[4.176s] INFO:colcon.colcon_core.shell:Creating package script '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove/share/glove/package.sh'
+[4.178s] INFO:colcon.colcon_core.shell:Creating package script '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove/share/glove/package.bash'
+[4.179s] INFO:colcon.colcon_core.shell:Creating package script '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove/share/glove/package.zsh'
+[4.181s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/glove/share/colcon-core/packages/glove)
+[4.182s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[4.183s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[4.183s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[4.183s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[4.192s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[4.192s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[4.192s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[4.214s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[4.215s] INFO:colcon.colcon_core.shell:Creating prefix script '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/local_setup.ps1'
+[4.220s] INFO:colcon.colcon_core.shell:Creating prefix util module '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/_local_setup_util_ps1.py'
+[4.223s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/setup.ps1'
+[4.227s] INFO:colcon.colcon_core.shell:Creating prefix script '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/local_setup.sh'
+[4.229s] INFO:colcon.colcon_core.shell:Creating prefix util module '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/_local_setup_util_sh.py'
+[4.231s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/setup.sh'
+[4.235s] INFO:colcon.colcon_core.shell:Creating prefix script '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/local_setup.bash'
+[4.237s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/setup.bash'
+[4.240s] INFO:colcon.colcon_core.shell:Creating prefix script '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/local_setup.zsh'
+[4.242s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/setup.zsh'

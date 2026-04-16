@@ -1,0 +1,33 @@
+[2.070s] Invoking command in '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/telekinesis': CISSY_SOURCE_CMD=source /opt/rmc-build-tools/sourceme.sh DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/telekinesis/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/telekinesis/build --no-deps symlink_data
+[2.247s] /usr/lib/python3/dist-packages/setuptools/dist.py:744: SetuptoolsDeprecationWarning: Invalid dash-separated options
+[2.247s] !!
+[2.247s] 
+[2.248s]         ********************************************************************************
+[2.248s]         Usage of dash-separated 'index-url' will not be supported in future
+[2.248s]         versions. Please use the underscore name 'index_url' instead.
+[2.248s] 
+[2.248s]         This deprecation is overdue, please update your project and remove deprecated
+[2.248s]         calls to avoid build errors in the future.
+[2.248s] 
+[2.248s]         See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+[2.249s]         ********************************************************************************
+[2.249s] 
+[2.249s] !!
+[2.249s]   opt = self.warn_dash_deprecation(opt, section)
+[2.743s] running develop
+[3.282s] running egg_info
+[3.336s] writing telekinesis.egg-info/PKG-INFO
+[3.337s] writing dependency_links to telekinesis.egg-info/dependency_links.txt
+[3.337s] writing entry points to telekinesis.egg-info/entry_points.txt
+[3.338s] writing requirements to telekinesis.egg-info/requires.txt
+[3.339s] writing top-level names to telekinesis.egg-info/top_level.txt
+[3.449s] reading manifest file 'telekinesis.egg-info/SOURCES.txt'
+[3.451s] writing manifest file 'telekinesis.egg-info/SOURCES.txt'
+[3.540s] running build_ext
+[3.540s] Creating /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/lib/python3.12/site-packages/telekinesis.egg-link (link to .)
+[3.542s] Installing dummy_glove_publisher script to /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/lib/telekinesis
+[3.543s] Installing leap_ik script to /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/lib/telekinesis
+[3.545s] 
+[3.545s] Installed /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/telekinesis
+[3.545s] running symlink_data
+[3.613s] Invoked command in '/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/telekinesis' returned '0': CISSY_SOURCE_CMD=source /opt/rmc-build-tools/sourceme.sh DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/telekinesis/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/telekinesis/build --no-deps symlink_data

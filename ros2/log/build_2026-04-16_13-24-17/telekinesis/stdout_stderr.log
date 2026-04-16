@@ -1,0 +1,31 @@
+/usr/lib/python3/dist-packages/setuptools/dist.py:744: SetuptoolsDeprecationWarning: Invalid dash-separated options
+!!
+
+        ********************************************************************************
+        Usage of dash-separated 'index-url' will not be supported in future
+        versions. Please use the underscore name 'index_url' instead.
+
+        This deprecation is overdue, please update your project and remove deprecated
+        calls to avoid build errors in the future.
+
+        See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+        ********************************************************************************
+
+!!
+  opt = self.warn_dash_deprecation(opt, section)
+running develop
+running egg_info
+writing telekinesis.egg-info/PKG-INFO
+writing dependency_links to telekinesis.egg-info/dependency_links.txt
+writing entry points to telekinesis.egg-info/entry_points.txt
+writing requirements to telekinesis.egg-info/requires.txt
+writing top-level names to telekinesis.egg-info/top_level.txt
+reading manifest file 'telekinesis.egg-info/SOURCES.txt'
+writing manifest file 'telekinesis.egg-info/SOURCES.txt'
+running build_ext
+Creating /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/lib/python3.12/site-packages/telekinesis.egg-link (link to .)
+Installing dummy_glove_publisher script to /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/lib/telekinesis
+Installing leap_ik script to /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/install/telekinesis/lib/telekinesis
+
+Installed /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/build/telekinesis
+running symlink_data

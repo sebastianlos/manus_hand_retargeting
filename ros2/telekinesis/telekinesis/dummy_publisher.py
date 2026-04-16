@@ -15,14 +15,21 @@ class DummyGlovePublisher(Node):
         msg.header.stamp = self.get_clock().now().to_msg()
         msg.header.frame_id = "glove_frame"
 
-        # MUST be at least 10 poses because subscriber indexes 0..9
-        for i in range(10):
+        # MUST be at least 10 poses because subscriber indexes 0..9???
+        for i in range(4):
             pose = Pose()
 
-            # simple structured fake hand motion
-            pose.position.x = 0.05 * i
-            pose.position.y = 0.02 * i
-            pose.position.z = 0.01 * i
+            if i == 0:
+
+                # simple structured fake hand motion
+                pose.position.x = -2.0 
+                pose.position.y = 1.0
+                pose.position.z = 5.0
+            else: 
+                
+                pose.position.x = i - 2.0 
+                pose.position.y = 1.0
+                pose.position.z = 3.0 
 
             # identity quaternion (no rotation)
             pose.orientation.x = 0.0

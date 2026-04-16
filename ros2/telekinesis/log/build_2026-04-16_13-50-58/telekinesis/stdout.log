@@ -1,0 +1,16 @@
+running develop
+running egg_info
+writing telekinesis.egg-info/PKG-INFO
+writing dependency_links to telekinesis.egg-info/dependency_links.txt
+writing entry points to telekinesis.egg-info/entry_points.txt
+writing requirements to telekinesis.egg-info/requires.txt
+writing top-level names to telekinesis.egg-info/top_level.txt
+reading manifest file 'telekinesis.egg-info/SOURCES.txt'
+writing manifest file 'telekinesis.egg-info/SOURCES.txt'
+running build_ext
+Creating /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/telekinesis/install/telekinesis/lib/python3.12/site-packages/telekinesis.egg-link (link to .)
+Installing dummy_glove_publisher script to /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/telekinesis/install/telekinesis/lib/telekinesis
+Installing leap_ik script to /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/telekinesis/install/telekinesis/lib/telekinesis
+
+Installed /volume/projects/f_gteam/losa_se/manus_retargeting_ros/Bidex_Manus_Teleop/ros2/telekinesis/build/telekinesis
+running symlink_data

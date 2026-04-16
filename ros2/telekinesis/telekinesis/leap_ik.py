@@ -30,9 +30,10 @@ class LeapPybulletIK(Node):
         path_src = os.path.dirname(path_src)
         self.is_left = self.declare_parameter('isLeft', False).get_parameter_value().bool_value
         self.glove_to_leap_mapping_scale = 1.6
-        self.leapEndEffectorIndex = [3, 4, 8, 9, 13, 14, 18, 19]
+        self.leapEndEffectorIndex = [3, 7, 11, 15] # [3, 4, 8, 9, 13, 14, 18, 19]
         if self.is_left:
             path_src = os.path.join(path_src, "leap_hand_mesh_left/robot_pybullet.urdf")
+            #path_src = os.path.join(path_src, "smart_hand_mesh_left/smarthand.urdf")
             ##You may have to set this path for your setup on ROS2
             self.LeapId = p.loadURDF(
                 path_src,
@@ -46,12 +47,13 @@ class LeapPybulletIK(Node):
             print("SUB CREATED left")
             self.get_logger().info("SUB CREATED left")
         else:
-            path_src = os.path.join(path_src, "leap_hand_mesh_right/robot_pybullet.urdf")
+            # path_src = os.path.join(path_src, "leap_hand_mesh_right/robot_pybullet.urdf")
+            path_src = os.path.join(path_src, "smart_hand_mesh_right/smarthand.urdf")
             ##You may have to set this path for your setup on ROS2
             self.LeapId = p.loadURDF(
                 path_src,
-                [-0.05, -0.03, -0.125],
-                p.getQuaternionFromEuler([0, 1.57, 1.57]),
+                [0, 0, 0],
+                p.getQuaternionFromEuler([0, 0, np.pi]),
                 useFixedBase = True
             )
             
@@ -65,6 +67,14 @@ class LeapPybulletIK(Node):
         useRealTimeSimulation = 0
         p.setRealTimeSimulation(useRealTimeSimulation)
         self.create_target_vis()
+        self.get_logger().info(f"end effector index: {self.leapEndEffectorIndex}")
+        self.get_logger().info(f"num joints: {p.getNumJoints(self.LeapId)}")
+        num_joints = p.getNumJoints(self.LeapId)
+
+        for i in range(num_joints):
+            info = p.getJointInfo(self.LeapId, i)
+            joint_name = info[1].decode("utf-8")
+            self.get_logger().info(f"joint_name: {joint_name}")
             
     def create_target_vis(self):
         # load balls
@@ -88,71 +98,84 @@ class LeapPybulletIK(Node):
         
     def update_target_vis(self, hand_pos):
         _, current_orientation = p.getBasePositionAndOrientation( self.ballMbt[0])
-        p.resetBasePositionAndOrientation(self.ballMbt[0], hand_pos[3], current_orientation)
+        p.resetBasePositionAndOrientation(self.ballMbt[0], hand_pos[0], current_orientation) # 3
         _, current_orientation = p.getBasePositionAndOrientation(self.ballMbt[1])
-        p.resetBasePositionAndOrientation(self.ballMbt[1], hand_pos[2], current_orientation)
+        p.resetBasePositionAndOrientation(self.ballMbt[1], hand_pos[1], current_orientation) #2
         _, current_orientation = p.getBasePositionAndOrientation(self.ballMbt[2])
-        p.resetBasePositionAndOrientation(self.ballMbt[2], hand_pos[7], current_orientation)
+        p.resetBasePositionAndOrientation(self.ballMbt[2], hand_pos[2], current_orientation) #7
         _, current_orientation = p.getBasePositionAndOrientation(self.ballMbt[3])
-        p.resetBasePositionAndOrientation(self.ballMbt[3], hand_pos[1], current_orientation)
+        p.resetBasePositionAndOrientation(self.ballMbt[3], hand_pos[3], current_orientation) #1
         
     def get_glove_data(self, pose):
         #gets the data converts it and then computes IK and visualizes
         poses = pose.poses
         self.get_logger().info(f"poses received: {len(pose.poses)}")
         hand_pos = []  
-        for i in range(0,10):
+        for i in range(0,4):
+            #range:10
             hand_pos.append([poses[i].position.x * self.glove_to_leap_mapping_scale * 1.15, poses[i].position.y * self.glove_to_leap_mapping_scale, -poses[i].position.z * self.glove_to_leap_mapping_scale])
         # hand_pos[2][0] = hand_pos[2][0] - 0.02  this isn't great because they won't oppose properly
         # hand_pos[3][0] = hand_pos[3][0] - 0.02    
         # hand_pos[6][0] = hand_pos[6][0] + 0.02
         # hand_pos[7][0] = hand_pos[7][0] + 0.02
         #hand_pos[2][1] = hand_pos[2][1] + 0.002
-        hand_pos[4][1] = hand_pos[4][1] + 0.002
-        hand_pos[6][1] = hand_pos[6][1] + 0.002
+        #hand_pos[4][1] = hand_pos[4][1] + 0.002
+        #hand_pos[6][1] = hand_pos[6][1] + 0.002
         self.compute_IK(hand_pos)
         self.update_target_vis(hand_pos)
         
     def compute_IK(self, hand_pos):
         p.stepSimulation()     
 
-        rightHandIndex_middle_pos = hand_pos[2]
-        rightHandIndex_pos = hand_pos[3]
+        #rightHandIndex_middle_pos = hand_pos[2]
+        rightHandIndex_pos = hand_pos[1]# hand_pos[3]
         
-        rightHandMiddle_middle_pos = hand_pos[4]
-        rightHandMiddle_pos = hand_pos[5]
+        #rightHandMiddle_middle_pos = hand_pos[4]
+        rightHandMiddle_pos = hand_pos[2] # hand_pos[5]
         
-        rightHandRing_middle_pos = hand_pos[6]
-        rightHandRing_pos = hand_pos[7]
+        #rightHandRing_middle_pos = hand_pos[6]
+        rightHandRing_pos = hand_pos[3] # hand_pos[7]
         
-        rightHandThumb_middle_pos = hand_pos[0]
-        rightHandThumb_pos = hand_pos[1]
+        #rightHandThumb_middle_pos = hand_pos[0]
+        rightHandThumb_pos = hand_pos[0] # hand_pos[1]
         
         leapEndEffectorPos = [
-            rightHandIndex_middle_pos,
+            #rightHandIndex_middle_pos,
             rightHandIndex_pos,
-            rightHandMiddle_middle_pos,
+            #rightHandMiddle_middle_pos,
             rightHandMiddle_pos,
-            rightHandRing_middle_pos,
+            #rightHandRing_middle_pos,
             rightHandRing_pos,
-            rightHandThumb_middle_pos,
+            #rightHandThumb_middle_pos,
             rightHandThumb_pos
         ]
 
-        jointPoses = p.calculateInverseKinematics2(
-            self.LeapId,
-            self.leapEndEffectorIndex,
-            leapEndEffectorPos,
-            solver=p.IK_DLS,
-            maxNumIterations=50,
-            residualThreshold=0.0001,
-        )
+        #jointPoses = p.calculateInverseKinematics2(
+        #    self.LeapId,
+        #    self.leapEndEffectorIndex,
+        #    leapEndEffectorPos,
+        #    solver=p.IK_DLS,
+        #    maxNumIterations=50,
+        #    residualThreshold=0.0001,
+        #)
+
+        jointPoses = []
+
+        for i in range(p.getNumJoints(self.LeapId)):
+            info = p.getJointInfo(self.LeapId, i)
+            lower = info[8]
+            upper = info[9]
+
+            if lower < upper:
+                jointPoses.append((lower + upper) / 2.0)
+            else:
+                jointPoses.append(0.0)
         
-        combined_jointPoses = (jointPoses[0:4] + (0.0,) + jointPoses[4:8] + (0.0,) + jointPoses[8:12] + (0.0,) + jointPoses[12:16] + (0.0,))
-        combined_jointPoses = list(combined_jointPoses)
+        # combined_jointPoses = (jointPoses[0:4] + (0.0,) + jointPoses[4:8]  + (0.0,) + jointPoses[8:12] + (0.0,) + jointPoses[12:16] + (0.0,))
+        combined_jointPoses = jointPoses # list(combined_jointPoses)
 
         # update the hand joints
-        for i in range(20):
+        for i in range(16): ##
             p.setJointMotorControl2(
                 bodyIndex=self.LeapId,
                 jointIndex=i,
